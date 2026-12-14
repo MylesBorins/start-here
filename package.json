@@ -21,7 +21,7 @@
   "devDependencies": {
     "@rollup/plugin-terser": "^1.0.0",
     "browser-sync": "^3.0.0",
-    "cssnano": "^7.1.2",
+    "cssnano": "^10.1.1",
     "eslint": "^10.0.0",
     "globals": "^17.3.0",
     "html-minifier-terser": "^7.2.0",
